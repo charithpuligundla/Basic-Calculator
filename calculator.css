@@ -1,0 +1,42 @@
+#del{
+    
+    font-size: 22px;
+    width:48px;
+}
+
+.number{
+    font-size:25px;
+}
+.operator{
+    font-size: 21px;
+}
+button:hover{
+    background-color: rgb(72, 255, 55);
+    color:rgb(249, 249, 249);
+    border-color: rgb(56, 46, 255);
+    border-radius:6px;
+
+}
+#numbering{
+    height:25px;
+    width: 110px;
+    background-color: rgb(199, 255, 206);
+    color:rgb(40, 2, 255);
+    font-size: 20px;
+    border:2px groove rgba(98, 103, 103, 0.904);
+    border-radius: 5px;
+}
+#clear{
+    font-size:larger;
+    height:30px;
+    padding-bottom: 25px;
+}
+#bcalc{
+       border: 2px solid black;
+      align-items: center;
+       width: 150px;
+       margin: auto;
+       padding: 5px;
+       background-color: rgb(231, 231, 231);
+    box-shadow: 6px 6px 8px rgba(10, 9, 9, 0.2);
+}
